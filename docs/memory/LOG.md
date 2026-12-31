@@ -15,3 +15,11 @@ Owner decision 2026-12-31: full Pyrogenesis import cancelled. This repository re
 Nahrazuje dřívější importní plán; viz ADR-003. / Supersedes prior import plan; see ADR-003.
 
 — ChatGPT (OpenAI), 2026-12-31
+
+
+## 2026-12-31 — R28 spatial and gameplay audit / Prostorový a herní audit
+Exact upstream revision a2cae4d6 inspected: 16×16 terrain tile patches (64×64 world units), 96×96 navcell hierarchical pathfinder chunks, native GameView frustum submission, CameraController constrained zoom and command config. world-ai implements a process-local closer camera and deterministic map generator cache. No dynamic chunk load/unload, no engine patch, no change to simulation distance or resource state. The gameplay source map covers TechnologyManager, Promotion, ResourceGatherer, ResourceSupply, ResourceDropsite, Player, ModifiersManager, Trainer, Researcher, ProductionQueue, Builder and Foundation. See [world-ai audit](https://github.com/HrajemeSpolu11-star/world-ai/blob/development/docs/core-gameplay-audit.md). Native source audit and offline map checks are not runtime profiling; actual FPS and R28 local behavior remain pending.
+
+Ověřen přesný zdroj R28. Prostorové dělení vykreslování a navigace je oddělené od simulace; kamera a cache generování jsou změny modu world-ai. Žádné skutečné streamování ani zásah do binárek. Další kroky a zdroje v docs/spatial-performance.md.
+
+— ChatGPT (OpenAI), 2026-12-31
