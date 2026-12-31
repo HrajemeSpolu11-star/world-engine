@@ -1,0 +1,1474 @@
+{
+  "schema": 1,
+  "upstream": "0ad/0ad",
+  "revision": "a2cae4d69f816e9e9d7eecb6bf88f762afc0c90d",
+  "trackedFiles": 29999,
+  "directories": 1149,
+  "truncated": false,
+  "format": "UTF-8 TSV, full repository-relative path, Git object SHA (not LFS content SHA), Git object byte count, mode, kind",
+  "catalogs": [
+    {
+      "module": ".gitea",
+      "path": "docs/atlas/catalog/.gitea.tsv",
+      "count": 8
+    },
+    {
+      "module": "binaries",
+      "path": "docs/atlas/catalog/binaries.tsv",
+      "count": 47
+    },
+    {
+      "module": "binaries/mods/_test.dae",
+      "path": "docs/atlas/catalog/binaries/mods/_test.dae.tsv",
+      "count": 3
+    },
+    {
+      "module": "binaries/mods/_test.gui",
+      "path": "docs/atlas/catalog/binaries/mods/_test.gui.tsv",
+      "count": 34
+    },
+    {
+      "module": "binaries/mods/_test.minimal",
+      "path": "docs/atlas/catalog/binaries/mods/_test.minimal.tsv",
+      "count": 38
+    },
+    {
+      "module": "binaries/mods/_test.mods",
+      "path": "docs/atlas/catalog/binaries/mods/_test.mods.tsv",
+      "count": 5
+    },
+    {
+      "module": "binaries/mods/_test.scriptinterface",
+      "path": "docs/atlas/catalog/binaries/mods/_test.scriptinterface.tsv",
+      "count": 32
+    },
+    {
+      "module": "binaries/mods/_test.sim",
+      "path": "docs/atlas/catalog/binaries/mods/_test.sim.tsv",
+      "count": 43
+    },
+    {
+      "module": "binaries/mods/_test.tex",
+      "path": "docs/atlas/catalog/binaries/mods/_test.tex.tsv",
+      "count": 7
+    },
+    {
+      "module": "binaries/mods/_test.xero",
+      "path": "docs/atlas/catalog/binaries/mods/_test.xero.tsv",
+      "count": 2
+    },
+    {
+      "module": "binaries/mods/mod",
+      "path": "docs/atlas/catalog/binaries/mods/mod.tsv",
+      "count": 547
+    },
+    {
+      "module": "build",
+      "path": "docs/atlas/catalog/build.tsv",
+      "count": 56
+    },
+    {
+      "module": "docs",
+      "path": "docs/atlas/catalog/docs.tsv",
+      "count": 13
+    },
+    {
+      "module": "libraries",
+      "path": "docs/atlas/catalog/libraries.tsv",
+      "count": 33
+    },
+    {
+      "module": "public/art",
+      "path": "docs/atlas/catalog/public/art.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/art/actors/campaigns",
+      "path": "docs/atlas/catalog/public/art/actors/campaigns.tsv",
+      "count": 31
+    },
+    {
+      "module": "public/art/actors/fauna",
+      "path": "docs/atlas/catalog/public/art/actors/fauna.tsv",
+      "count": 96
+    },
+    {
+      "module": "public/art/actors/flora",
+      "path": "docs/atlas/catalog/public/art/actors/flora.tsv",
+      "count": 185
+    },
+    {
+      "module": "public/art/actors/fungi",
+      "path": "docs/atlas/catalog/public/art/actors/fungi.tsv",
+      "count": 18
+    },
+    {
+      "module": "public/art/actors/geology",
+      "path": "docs/atlas/catalog/public/art/actors/geology.tsv",
+      "count": 138
+    },
+    {
+      "module": "public/art/actors/particle",
+      "path": "docs/atlas/catalog/public/art/actors/particle.tsv",
+      "count": 63
+    },
+    {
+      "module": "public/art/actors/props",
+      "path": "docs/atlas/catalog/public/art/actors/props-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/actors/props",
+      "path": "docs/atlas/catalog/public/art/actors/props-02.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/actors/props",
+      "path": "docs/atlas/catalog/public/art/actors/props-03.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/actors/props",
+      "path": "docs/atlas/catalog/public/art/actors/props-04.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/actors/props",
+      "path": "docs/atlas/catalog/public/art/actors/props-05.tsv",
+      "count": 178
+    },
+    {
+      "module": "public/art/actors/special",
+      "path": "docs/atlas/catalog/public/art/actors/special.tsv",
+      "count": 40
+    },
+    {
+      "module": "public/art/actors/structures",
+      "path": "docs/atlas/catalog/public/art/actors/structures.tsv",
+      "count": 779
+    },
+    {
+      "module": "public/art/actors/temp",
+      "path": "docs/atlas/catalog/public/art/actors/temp.tsv",
+      "count": 11
+    },
+    {
+      "module": "public/art/actors/units",
+      "path": "docs/atlas/catalog/public/art/actors/units-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/actors/units",
+      "path": "docs/atlas/catalog/public/art/actors/units-02.tsv",
+      "count": 135
+    },
+    {
+      "module": "public/art/animation/biped",
+      "path": "docs/atlas/catalog/public/art/animation/biped.tsv",
+      "count": 651
+    },
+    {
+      "module": "public/art/animation/mechanical",
+      "path": "docs/atlas/catalog/public/art/animation/mechanical.tsv",
+      "count": 188
+    },
+    {
+      "module": "public/art/animation/other",
+      "path": "docs/atlas/catalog/public/art/animation/other.tsv",
+      "count": 47
+    },
+    {
+      "module": "public/art/animation/others",
+      "path": "docs/atlas/catalog/public/art/animation/others.tsv",
+      "count": 60
+    },
+    {
+      "module": "public/art/animation/quadraped",
+      "path": "docs/atlas/catalog/public/art/animation/quadraped.tsv",
+      "count": 274
+    },
+    {
+      "module": "public/art/icons",
+      "path": "docs/atlas/catalog/public/art/icons.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/art/materials",
+      "path": "docs/atlas/catalog/public/art/materials.tsv",
+      "count": 36
+    },
+    {
+      "module": "public/art/meshes/gaia",
+      "path": "docs/atlas/catalog/public/art/meshes/gaia.tsv",
+      "count": 713
+    },
+    {
+      "module": "public/art/meshes/props",
+      "path": "docs/atlas/catalog/public/art/meshes/props-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/meshes/props",
+      "path": "docs/atlas/catalog/public/art/meshes/props-02.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/meshes/props",
+      "path": "docs/atlas/catalog/public/art/meshes/props-03.tsv",
+      "count": 711
+    },
+    {
+      "module": "public/art/meshes/skeletal",
+      "path": "docs/atlas/catalog/public/art/meshes/skeletal.tsv",
+      "count": 131
+    },
+    {
+      "module": "public/art/meshes/structural",
+      "path": "docs/atlas/catalog/public/art/meshes/structural-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/meshes/structural",
+      "path": "docs/atlas/catalog/public/art/meshes/structural-02.tsv",
+      "count": 314
+    },
+    {
+      "module": "public/art/meshes/temp",
+      "path": "docs/atlas/catalog/public/art/meshes/temp.tsv",
+      "count": 6
+    },
+    {
+      "module": "public/art/meshes/test",
+      "path": "docs/atlas/catalog/public/art/meshes/test.tsv",
+      "count": 5
+    },
+    {
+      "module": "public/art/particles",
+      "path": "docs/atlas/catalog/public/art/particles.tsv",
+      "count": 68
+    },
+    {
+      "module": "public/art/skeletons",
+      "path": "docs/atlas/catalog/public/art/skeletons.tsv",
+      "count": 81
+    },
+    {
+      "module": "public/art/terrains",
+      "path": "docs/atlas/catalog/public/art/terrains.tsv",
+      "count": 719
+    },
+    {
+      "module": "public/art/textures",
+      "path": "docs/atlas/catalog/public/art/textures.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/art/textures/animated",
+      "path": "docs/atlas/catalog/public/art/textures/animated.tsv",
+      "count": 242
+    },
+    {
+      "module": "public/art/textures/cursors",
+      "path": "docs/atlas/catalog/public/art/textures/cursors.tsv",
+      "count": 95
+    },
+    {
+      "module": "public/art/textures/misc",
+      "path": "docs/atlas/catalog/public/art/textures/misc.tsv",
+      "count": 3
+    },
+    {
+      "module": "public/art/textures/particles",
+      "path": "docs/atlas/catalog/public/art/textures/particles.tsv",
+      "count": 41
+    },
+    {
+      "module": "public/art/textures/selection",
+      "path": "docs/atlas/catalog/public/art/textures/selection.tsv",
+      "count": 56
+    },
+    {
+      "module": "public/art/textures/skies",
+      "path": "docs/atlas/catalog/public/art/textures/skies.tsv",
+      "count": 101
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-02.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-03.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-04.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-05.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-06.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-07.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/skins",
+      "path": "docs/atlas/catalog/public/art/textures/skins-08.tsv",
+      "count": 90
+    },
+    {
+      "module": "public/art/textures/terrain",
+      "path": "docs/atlas/catalog/public/art/textures/terrain-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/terrain",
+      "path": "docs/atlas/catalog/public/art/textures/terrain-02.tsv",
+      "count": 178
+    },
+    {
+      "module": "public/art/textures/ui",
+      "path": "docs/atlas/catalog/public/art/textures/ui-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/art/textures/ui",
+      "path": "docs/atlas/catalog/public/art/textures/ui-02.tsv",
+      "count": 676
+    },
+    {
+      "module": "public/art/variants",
+      "path": "docs/atlas/catalog/public/art/variants.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/art/variants/biped",
+      "path": "docs/atlas/catalog/public/art/variants/biped.tsv",
+      "count": 334
+    },
+    {
+      "module": "public/art/variants/capes",
+      "path": "docs/atlas/catalog/public/art/variants/capes.tsv",
+      "count": 10
+    },
+    {
+      "module": "public/art/variants/clothes",
+      "path": "docs/atlas/catalog/public/art/variants/clothes.tsv",
+      "count": 25
+    },
+    {
+      "module": "public/art/variants/others",
+      "path": "docs/atlas/catalog/public/art/variants/others.tsv",
+      "count": 61
+    },
+    {
+      "module": "public/art/variants/quadraped",
+      "path": "docs/atlas/catalog/public/art/variants/quadraped.tsv",
+      "count": 260
+    },
+    {
+      "module": "public/art/variants/shields",
+      "path": "docs/atlas/catalog/public/art/variants/shields.tsv",
+      "count": 457
+    },
+    {
+      "module": "public/art/variants/structures",
+      "path": "docs/atlas/catalog/public/art/variants/structures.tsv",
+      "count": 19
+    },
+    {
+      "module": "public/audio",
+      "path": "docs/atlas/catalog/public/audio-01.tsv",
+      "count": 800
+    },
+    {
+      "module": "public/audio",
+      "path": "docs/atlas/catalog/public/audio-02.tsv",
+      "count": 663
+    },
+    {
+      "module": "public/autostart",
+      "path": "docs/atlas/catalog/public/autostart.tsv",
+      "count": 5
+    },
+    {
+      "module": "public/campaigns",
+      "path": "docs/atlas/catalog/public/campaigns.tsv",
+      "count": 2
+    },
+    {
+      "module": "public/gamesettings",
+      "path": "docs/atlas/catalog/public/gamesettings.tsv",
+      "count": 41
+    },
+    {
+      "module": "public/globalscripts",
+      "path": "docs/atlas/catalog/public/globalscripts.tsv",
+      "count": 27
+    },
+    {
+      "module": "public/gui",
+      "path": "docs/atlas/catalog/public/gui.tsv",
+      "count": 695
+    },
+    {
+      "module": "public/l10n",
+      "path": "docs/atlas/catalog/public/l10n.tsv",
+      "count": 2
+    },
+    {
+      "module": "public/maps",
+      "path": "docs/atlas/catalog/public/maps.tsv",
+      "count": 599
+    },
+    {
+      "module": "public/mod.json",
+      "path": "docs/atlas/catalog/public/mod.json.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/shaders",
+      "path": "docs/atlas/catalog/public/shaders.tsv",
+      "count": 29
+    },
+    {
+      "module": "public/simulation/ai",
+      "path": "docs/atlas/catalog/public/simulation/ai.tsv",
+      "count": 44
+    },
+    {
+      "module": "public/simulation/components",
+      "path": "docs/atlas/catalog/public/simulation/components.tsv",
+      "count": 213
+    },
+    {
+      "module": "public/simulation/data",
+      "path": "docs/atlas/catalog/public/simulation/data.tsv",
+      "count": 389
+    },
+    {
+      "module": "public/simulation/helpers",
+      "path": "docs/atlas/catalog/public/simulation/helpers.tsv",
+      "count": 19
+    },
+    {
+      "module": "public/simulation/templates",
+      "path": "docs/atlas/catalog/public/simulation/templates.tsv",
+      "count": 181
+    },
+    {
+      "module": "public/simulation/templates/birds",
+      "path": "docs/atlas/catalog/public/simulation/templates/birds.tsv",
+      "count": 1
+    },
+    {
+      "module": "public/simulation/templates/campaigns",
+      "path": "docs/atlas/catalog/public/simulation/templates/campaigns.tsv",
+      "count": 6
+    },
+    {
+      "module": "public/simulation/templates/gaia",
+      "path": "docs/atlas/catalog/public/simulation/templates/gaia.tsv",
+      "count": 275
+    },
+    {
+      "module": "public/simulation/templates/mixins",
+      "path": "docs/atlas/catalog/public/simulation/templates/mixins.tsv",
+      "count": 19
+    },
+    {
+      "module": "public/simulation/templates/obstructors",
+      "path": "docs/atlas/catalog/public/simulation/templates/obstructors.tsv",
+      "count": 9
+    },
+    {
+      "module": "public/simulation/templates/rubble",
+      "path": "docs/atlas/catalog/public/simulation/templates/rubble.tsv",
+      "count": 30
+    },
+    {
+      "module": "public/simulation/templates/skirmish",
+      "path": "docs/atlas/catalog/public/simulation/templates/skirmish.tsv",
+      "count": 39
+    },
+    {
+      "module": "public/simulation/templates/special",
+      "path": "docs/atlas/catalog/public/simulation/templates/special.tsv",
+      "count": 66
+    },
+    {
+      "module": "public/simulation/templates/structures",
+      "path": "docs/atlas/catalog/public/simulation/templates/structures.tsv",
+      "count": 565
+    },
+    {
+      "module": "public/simulation/templates/territory_pulls",
+      "path": "docs/atlas/catalog/public/simulation/templates/territory_pulls.tsv",
+      "count": 6
+    },
+    {
+      "module": "public/simulation/templates/trigger",
+      "path": "docs/atlas/catalog/public/simulation/templates/trigger.tsv",
+      "count": 11
+    },
+    {
+      "module": "public/simulation/templates/units",
+      "path": "docs/atlas/catalog/public/simulation/templates/units.tsv",
+      "count": 754
+    },
+    {
+      "module": "public/simulation/templates/vision_revealers",
+      "path": "docs/atlas/catalog/public/simulation/templates/vision_revealers.tsv",
+      "count": 9
+    },
+    {
+      "module": "root",
+      "path": "docs/atlas/catalog/root.tsv",
+      "count": 18
+    },
+    {
+      "module": "source",
+      "path": "docs/atlas/catalog/source.tsv",
+      "count": 3
+    },
+    {
+      "module": "source/collada",
+      "path": "docs/atlas/catalog/source/collada.tsv",
+      "count": 22
+    },
+    {
+      "module": "source/dapinterface",
+      "path": "docs/atlas/catalog/source/dapinterface.tsv",
+      "count": 3
+    },
+    {
+      "module": "source/graphics",
+      "path": "docs/atlas/catalog/source/graphics.tsv",
+      "count": 132
+    },
+    {
+      "module": "source/gui",
+      "path": "docs/atlas/catalog/source/gui.tsv",
+      "count": 99
+    },
+    {
+      "module": "source/i18n",
+      "path": "docs/atlas/catalog/source/i18n.tsv",
+      "count": 4
+    },
+    {
+      "module": "source/lib",
+      "path": "docs/atlas/catalog/source/lib.tsv",
+      "count": 277
+    },
+    {
+      "module": "source/lobby",
+      "path": "docs/atlas/catalog/source/lobby.tsv",
+      "count": 9
+    },
+    {
+      "module": "source/maths",
+      "path": "docs/atlas/catalog/source/maths.tsv",
+      "count": 46
+    },
+    {
+      "module": "source/mocks",
+      "path": "docs/atlas/catalog/source/mocks.tsv",
+      "count": 4
+    },
+    {
+      "module": "source/network",
+      "path": "docs/atlas/catalog/source/network.tsv",
+      "count": 37
+    },
+    {
+      "module": "source/pch",
+      "path": "docs/atlas/catalog/source/pch.tsv",
+      "count": 22
+    },
+    {
+      "module": "source/ps",
+      "path": "docs/atlas/catalog/source/ps.tsv",
+      "count": 154
+    },
+    {
+      "module": "source/renderer",
+      "path": "docs/atlas/catalog/source/renderer.tsv",
+      "count": 144
+    },
+    {
+      "module": "source/rlinterface",
+      "path": "docs/atlas/catalog/source/rlinterface.tsv",
+      "count": 2
+    },
+    {
+      "module": "source/scriptinterface",
+      "path": "docs/atlas/catalog/source/scriptinterface.tsv",
+      "count": 28
+    },
+    {
+      "module": "source/simulation2",
+      "path": "docs/atlas/catalog/source/simulation2.tsv",
+      "count": 233
+    },
+    {
+      "module": "source/soundmanager",
+      "path": "docs/atlas/catalog/source/soundmanager.tsv",
+      "count": 22
+    },
+    {
+      "module": "source/third_party",
+      "path": "docs/atlas/catalog/source/third_party.tsv",
+      "count": 72
+    },
+    {
+      "module": "source/tools",
+      "path": "docs/atlas/catalog/source/tools.tsv",
+      "count": 370
+    }
+  ],
+  "modules": {
+    "root": {
+      "files": 18,
+      "extensions": {
+        "editorconfig": 1,
+        "gitattributes": 1,
+        "gitignore": 1,
+        "json": 2,
+        "lfsconfig": 1,
+        "yaml": 3,
+        "shellcheckrc": 1,
+        "md": 2,
+        "mjs": 1,
+        "txt": 4,
+        "toml": 1
+      }
+    },
+    ".gitea": {
+      "files": 8,
+      "extensions": {
+        "[none]": 1,
+        "yaml": 3,
+        "md": 1,
+        "yml": 3
+      }
+    },
+    "binaries": {
+      "files": 47,
+      "extensions": {
+        "cfg": 2,
+        "txt": 3,
+        "[none]": 1,
+        "json": 2,
+        "dae": 2,
+        "xml": 2,
+        "pmd": 1,
+        "js": 1,
+        "bmp": 6,
+        "ico": 1,
+        "png": 23,
+        "bat": 3
+      }
+    },
+    "binaries/mods/_test.dae": {
+      "files": 3,
+      "extensions": {
+        "xml": 1,
+        "dae": 2
+      }
+    },
+    "binaries/mods/_test.gui": {
+      "files": 34,
+      "extensions": {
+        "js": 13,
+        "xml": 19,
+        "rng": 2
+      }
+    },
+    "binaries/mods/_test.minimal": {
+      "files": 38,
+      "extensions": {
+        "tga": 1,
+        "dds": 16,
+        "ttf": 3,
+        "vs": 10,
+        "xml": 7,
+        "fs": 1
+      }
+    },
+    "binaries/mods/_test.mods": {
+      "files": 5,
+      "extensions": {
+        "cfg": 5
+      }
+    },
+    "binaries/mods/_test.scriptinterface": {
+      "files": 32,
+      "extensions": {
+        "js": 32
+      }
+    },
+    "binaries/mods/_test.sim": {
+      "files": 43,
+      "extensions": {
+        "js": 20,
+        "rng": 2,
+        "xml": 21
+      }
+    },
+    "binaries/mods/_test.tex": {
+      "files": 7,
+      "extensions": {
+        "dds": 3,
+        "png": 3,
+        "tga": 1
+      }
+    },
+    "binaries/mods/_test.xero": {
+      "files": 2,
+      "extensions": {
+        "xml": 2
+      }
+    },
+    "binaries/mods/mod": {
+      "files": 547,
+      "extensions": {
+        "txt": 11,
+        "rng": 12,
+        "png": 119,
+        "xml": 121,
+        "dds": 125,
+        "ogg": 2,
+        "js": 36,
+        "ttf": 8,
+        "otf": 8,
+        "[none]": 1,
+        "json": 1,
+        "fp": 15,
+        "vp": 14,
+        "fs": 22,
+        "h": 32,
+        "vs": 16,
+        "cs": 4
+      }
+    },
+    "public/art": {
+      "files": 1,
+      "extensions": {
+        "txt": 1
+      }
+    },
+    "public/art/actors/campaigns": {
+      "files": 31,
+      "extensions": {
+        "xml": 31
+      }
+    },
+    "public/art/actors/fauna": {
+      "files": 96,
+      "extensions": {
+        "xml": 96
+      }
+    },
+    "public/art/actors/flora": {
+      "files": 185,
+      "extensions": {
+        "xml": 185
+      }
+    },
+    "public/art/actors/fungi": {
+      "files": 18,
+      "extensions": {
+        "xml": 18
+      }
+    },
+    "public/art/actors/geology": {
+      "files": 138,
+      "extensions": {
+        "xml": 138
+      }
+    },
+    "public/art/actors/particle": {
+      "files": 63,
+      "extensions": {
+        "xml": 63
+      }
+    },
+    "public/art/actors/props": {
+      "files": 3378,
+      "extensions": {
+        "xml": 3378
+      }
+    },
+    "public/art/actors/special": {
+      "files": 40,
+      "extensions": {
+        "xml": 40
+      }
+    },
+    "public/art/actors/structures": {
+      "files": 779,
+      "extensions": {
+        "xml": 779
+      }
+    },
+    "public/art/actors/temp": {
+      "files": 11,
+      "extensions": {
+        "xml": 11
+      }
+    },
+    "public/art/actors/units": {
+      "files": 935,
+      "extensions": {
+        "xml": 935
+      }
+    },
+    "public/art/animation/biped": {
+      "files": 651,
+      "extensions": {
+        "dae": 651
+      }
+    },
+    "public/art/animation/mechanical": {
+      "files": 188,
+      "extensions": {
+        "dae": 188
+      }
+    },
+    "public/art/animation/other": {
+      "files": 47,
+      "extensions": {
+        "dae": 47
+      }
+    },
+    "public/art/animation/others": {
+      "files": 60,
+      "extensions": {
+        "dae": 60
+      }
+    },
+    "public/art/animation/quadraped": {
+      "files": 274,
+      "extensions": {
+        "dae": 274
+      }
+    },
+    "public/art/icons": {
+      "files": 1,
+      "extensions": {
+        "png": 1
+      }
+    },
+    "public/art/materials": {
+      "files": 36,
+      "extensions": {
+        "xml": 36
+      }
+    },
+    "public/art/meshes/gaia": {
+      "files": 713,
+      "extensions": {
+        "dae": 713
+      }
+    },
+    "public/art/meshes/props": {
+      "files": 2311,
+      "extensions": {
+        "dae": 2311
+      }
+    },
+    "public/art/meshes/skeletal": {
+      "files": 131,
+      "extensions": {
+        "dae": 131
+      }
+    },
+    "public/art/meshes/structural": {
+      "files": 1114,
+      "extensions": {
+        "dae": 1114
+      }
+    },
+    "public/art/meshes/temp": {
+      "files": 6,
+      "extensions": {
+        "dae": 6
+      }
+    },
+    "public/art/meshes/test": {
+      "files": 5,
+      "extensions": {
+        "dae": 5
+      }
+    },
+    "public/art/particles": {
+      "files": 68,
+      "extensions": {
+        "xml": 67,
+        "rng": 1
+      }
+    },
+    "public/art/skeletons": {
+      "files": 81,
+      "extensions": {
+        "xml": 80,
+        "txt": 1
+      }
+    },
+    "public/art/terrains": {
+      "files": 719,
+      "extensions": {
+        "xml": 719
+      }
+    },
+    "public/art/textures/animated": {
+      "files": 242,
+      "extensions": {
+        "png": 120,
+        "dds": 62,
+        "tga": 60
+      }
+    },
+    "public/art/textures/cursors": {
+      "files": 95,
+      "extensions": {
+        "png": 47,
+        "txt": 48
+      }
+    },
+    "public/art/textures/misc": {
+      "files": 3,
+      "extensions": {
+        "png": 2,
+        "xml": 1
+      }
+    },
+    "public/art/textures/particles": {
+      "files": 41,
+      "extensions": {
+        "png": 41
+      }
+    },
+    "public/art/textures/selection": {
+      "files": 56,
+      "extensions": {
+        "png": 56
+      }
+    },
+    "public/art/textures/skies": {
+      "files": 101,
+      "extensions": {
+        "dds": 101
+      }
+    },
+    "public/art/textures/skins": {
+      "files": 5690,
+      "extensions": {
+        "png": 4972,
+        "dds": 717,
+        "xml": 1
+      }
+    },
+    "public/art/textures/terrain": {
+      "files": 978,
+      "extensions": {
+        "png": 698,
+        "dds": 279,
+        "xml": 1
+      }
+    },
+    "public/art/textures": {
+      "files": 1,
+      "extensions": {
+        "xml": 1
+      }
+    },
+    "public/art/textures/ui": {
+      "files": 1476,
+      "extensions": {
+        "png": 1450,
+        "dds": 17,
+        "xml": 8,
+        "txt": 1
+      }
+    },
+    "public/art/variants/biped": {
+      "files": 334,
+      "extensions": {
+        "xml": 334
+      }
+    },
+    "public/art/variants/capes": {
+      "files": 10,
+      "extensions": {
+        "xml": 10
+      }
+    },
+    "public/art/variants/clothes": {
+      "files": 25,
+      "extensions": {
+        "xml": 25
+      }
+    },
+    "public/art/variants/others": {
+      "files": 61,
+      "extensions": {
+        "xml": 61
+      }
+    },
+    "public/art/variants/quadraped": {
+      "files": 260,
+      "extensions": {
+        "xml": 260
+      }
+    },
+    "public/art/variants/shields": {
+      "files": 457,
+      "extensions": {
+        "xml": 457
+      }
+    },
+    "public/art/variants/structures": {
+      "files": 19,
+      "extensions": {
+        "xml": 19
+      }
+    },
+    "public/art/variants": {
+      "files": 1,
+      "extensions": {
+        "rng": 1
+      }
+    },
+    "public/audio": {
+      "files": 1463,
+      "extensions": {
+        "txt": 1,
+        "xml": 362,
+        "ogg": 1098,
+        "sfk": 1,
+        "png": 1
+      }
+    },
+    "public/autostart": {
+      "files": 5,
+      "extensions": {
+        "js": 5
+      }
+    },
+    "public/campaigns": {
+      "files": 2,
+      "extensions": {
+        "json": 2
+      }
+    },
+    "public/gamesettings": {
+      "files": 41,
+      "extensions": {
+        "js": 41
+      }
+    },
+    "public/globalscripts": {
+      "files": 27,
+      "extensions": {
+        "js": 27
+      }
+    },
+    "public/gui": {
+      "files": 695,
+      "extensions": {
+        "js": 365,
+        "xml": 228,
+        "json": 17,
+        "txt": 85
+      }
+    },
+    "public/l10n": {
+      "files": 2,
+      "extensions": {
+        "[none]": 1,
+        "json": 1
+      }
+    },
+    "public/maps": {
+      "files": 599,
+      "extensions": {
+        "txt": 1,
+        "js": 173,
+        "json": 107,
+        "png": 12,
+        "pmp": 150,
+        "xml": 156
+      }
+    },
+    "public/mod.json": {
+      "files": 1,
+      "extensions": {
+        "json": 1
+      }
+    },
+    "public/shaders": {
+      "files": 29,
+      "extensions": {
+        "fp": 1,
+        "vp": 2,
+        "xml": 14,
+        "fs": 6,
+        "h": 3,
+        "vs": 3
+      }
+    },
+    "public/simulation/ai": {
+      "files": 44,
+      "extensions": {
+        "js": 43,
+        "json": 1
+      }
+    },
+    "public/simulation/components": {
+      "files": 213,
+      "extensions": {
+        "js": 213
+      }
+    },
+    "public/simulation/data": {
+      "files": 389,
+      "extensions": {
+        "json": 389
+      }
+    },
+    "public/simulation/helpers": {
+      "files": 19,
+      "extensions": {
+        "js": 19
+      }
+    },
+    "public/simulation/templates/birds": {
+      "files": 1,
+      "extensions": {
+        "xml": 1
+      }
+    },
+    "public/simulation/templates/campaigns": {
+      "files": 6,
+      "extensions": {
+        "xml": 6
+      }
+    },
+    "public/simulation/templates/gaia": {
+      "files": 275,
+      "extensions": {
+        "xml": 275
+      }
+    },
+    "public/simulation/templates/mixins": {
+      "files": 19,
+      "extensions": {
+        "xml": 19
+      }
+    },
+    "public/simulation/templates/obstructors": {
+      "files": 9,
+      "extensions": {
+        "xml": 9
+      }
+    },
+    "public/simulation/templates/rubble": {
+      "files": 30,
+      "extensions": {
+        "xml": 30
+      }
+    },
+    "public/simulation/templates/skirmish": {
+      "files": 39,
+      "extensions": {
+        "xml": 39
+      }
+    },
+    "public/simulation/templates/special": {
+      "files": 66,
+      "extensions": {
+        "xml": 66
+      }
+    },
+    "public/simulation/templates/structures": {
+      "files": 565,
+      "extensions": {
+        "xml": 565
+      }
+    },
+    "public/simulation/templates": {
+      "files": 181,
+      "extensions": {
+        "xml": 181
+      }
+    },
+    "public/simulation/templates/territory_pulls": {
+      "files": 6,
+      "extensions": {
+        "xml": 6
+      }
+    },
+    "public/simulation/templates/trigger": {
+      "files": 11,
+      "extensions": {
+        "xml": 11
+      }
+    },
+    "public/simulation/templates/units": {
+      "files": 754,
+      "extensions": {
+        "xml": 754
+      }
+    },
+    "public/simulation/templates/vision_revealers": {
+      "files": 9,
+      "extensions": {
+        "xml": 9
+      }
+    },
+    "build": {
+      "files": 56,
+      "extensions": {
+        "patch": 3,
+        "xml": 5,
+        "[none]": 1,
+        "mk": 2,
+        "cpp": 1,
+        "properties": 1,
+        "png": 5,
+        "java": 1,
+        "sh": 5,
+        "bat": 2,
+        "txt": 1,
+        "dockerfile": 3,
+        "jenkinsfile": 9,
+        "md": 3,
+        "lua": 6,
+        "c": 2,
+        "desktop": 1,
+        "icns": 1,
+        "strings": 1,
+        "bmp": 1,
+        "ico": 2
+      }
+    },
+    "docs": {
+      "files": 13,
+      "extensions": {
+        "md": 1,
+        "txt": 1,
+        "dox": 1,
+        "png": 1,
+        "css": 1,
+        "pdf": 4,
+        "tex": 3,
+        "bib": 1
+      }
+    },
+    "libraries": {
+      "files": 33,
+      "extensions": {
+        "txt": 1,
+        "sh": 10,
+        "bat": 1,
+        "patch": 11,
+        "diff": 9,
+        "[none]": 1
+      }
+    },
+    "source": {
+      "files": 3,
+      "extensions": {
+        "tpl": 1,
+        "cpp": 2
+      }
+    },
+    "source/collada": {
+      "files": 22,
+      "extensions": {
+        "cpp": 10,
+        "h": 10,
+        "bat": 1,
+        "py": 1
+      }
+    },
+    "source/dapinterface": {
+      "files": 3,
+      "extensions": {
+        "cpp": 1,
+        "h": 2
+      }
+    },
+    "source/graphics": {
+      "files": 132,
+      "extensions": {
+        "cpp": 57,
+        "h": 75
+      }
+    },
+    "source/gui": {
+      "files": 99,
+      "extensions": {
+        "cpp": 44,
+        "h": 55
+      }
+    },
+    "source/i18n": {
+      "files": 4,
+      "extensions": {
+        "cpp": 2,
+        "h": 2
+      }
+    },
+    "source/lib": {
+      "files": 277,
+      "extensions": {
+        "h": 166,
+        "cpp": 103,
+        "mm": 4,
+        "manifest": 1,
+        "rc": 3
+      }
+    },
+    "source/lobby": {
+      "files": 9,
+      "extensions": {
+        "cpp": 5,
+        "h": 4
+      }
+    },
+    "source/maths": {
+      "files": 46,
+      "extensions": {
+        "cpp": 16,
+        "h": 30
+      }
+    },
+    "source/mocks": {
+      "files": 4,
+      "extensions": {
+        "h": 2,
+        "cpp": 2
+      }
+    },
+    "source/network": {
+      "files": 37,
+      "extensions": {
+        "h": 23,
+        "cpp": 14
+      }
+    },
+    "source/pch": {
+      "files": 22,
+      "extensions": {
+        "cpp": 11,
+        "h": 11
+      }
+    },
+    "source/ps": {
+      "files": 154,
+      "extensions": {
+        "cpp": 62,
+        "h": 92
+      }
+    },
+    "source/renderer": {
+      "files": 144,
+      "extensions": {
+        "cpp": 64,
+        "h": 80
+      }
+    },
+    "source/rlinterface": {
+      "files": 2,
+      "extensions": {
+        "cpp": 1,
+        "h": 1
+      }
+    },
+    "source/scriptinterface": {
+      "files": 28,
+      "extensions": {
+        "h": 19,
+        "cpp": 9
+      }
+    },
+    "source/simulation2": {
+      "files": 233,
+      "extensions": {
+        "h": 121,
+        "cpp": 112
+      }
+    },
+    "source/soundmanager": {
+      "files": 22,
+      "extensions": {
+        "h": 12,
+        "cpp": 10
+      }
+    },
+    "source/third_party": {
+      "files": 72,
+      "extensions": {
+        "cpp": 20,
+        "h": 23,
+        "md": 4,
+        "txt": 9,
+        "patch": 1,
+        "cmd": 1,
+        "sh": 1,
+        "c": 2,
+        "hpp": 11
+      }
+    },
+    "source/tools": {
+      "files": 370,
+      "extensions": {
+        "txt": 10,
+        "cpp": 92,
+        "rc": 3,
+        "pl": 6,
+        "h": 74,
+        "xpm": 3,
+        "ico": 4,
+        "entitlements": 1,
+        "nsi": 1,
+        "nsh": 1,
+        "sh": 15,
+        "py": 64,
+        "xsl": 2,
+        "css": 8,
+        "exe": 2,
+        "dll": 4,
+        "md": 6,
+        "bat": 1,
+        "vbs": 1,
+        "js": 12,
+        "html": 16,
+        "json": 1,
+        "pm": 2,
+        "png": 9,
+        "gif": 28,
+        "jpg": 4
+      }
+    }
+  }
+}

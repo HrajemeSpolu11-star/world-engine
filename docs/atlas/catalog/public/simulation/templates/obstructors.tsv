@@ -1,0 +1,10 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/simulation/templates/obstructors/movement_24x24.xml	a103b9b97af00529d278939110bddc5583258cd4	676	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/movement_36x36.xml	012fab39c716b315530925fa744917846cb0ee7b	676	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/movement_8x36.xml	6524c7f1d1fc731a651243411c8c1b5c1150f66e	674	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/movement_8x8.xml	8dfd060a4452d4b92f2c9e9f361f8b4d331e5c4b	672	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/placement_24x24.xml	190fa0945e11373a272dc19683f2c15c57304c7b	595	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/placement_36x36.xml	9035e2eb9cd171e53c0be4cb8af7698c2d5dc420	595	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/placement_8x36.xml	52d64162e0b57168546a8fdd71f957d3cb7d15c3	593	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/placement_8x8.xml	0982588368f5fe76c5d106f73bca15ce9e525b5e	591	100644	blob
+binaries/data/mods/public/simulation/templates/obstructors/placement.xml	d359d29428948abbaddbfc22f77e71992afd5c44	1713	100644	blob

@@ -1,0 +1,4 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/_test.dae/art/actors/jav2.xml	b0ccacf00212ab38287186b8ea20f5c4c49eda0c	403	100644	blob
+binaries/data/mods/_test.dae/art/animation/jav2.dae	f09f8530b80f63df64ab2917924601900657b7ae	131	100644	blob
+binaries/data/mods/_test.dae/art/meshes/jav2.dae	f09f8530b80f63df64ab2917924601900657b7ae	131	100644	blob

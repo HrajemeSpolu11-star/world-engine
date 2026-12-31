@@ -1,0 +1,7 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/simulation/templates/campaigns/army_mace_hero_alexander.xml	61c802cadd49165d7f82d1591591e82a6ccb1289	1333	100644	blob
+binaries/data/mods/public/simulation/templates/campaigns/army_mace_standard.xml	59ce87d9507d5c727289de8ac0192c39ed62a949	994	100644	blob
+binaries/data/mods/public/simulation/templates/campaigns/army_spart_hero_leonidas.xml	118adda19d3915689ad630119af624c570be5539	1316	100644	blob
+binaries/data/mods/public/simulation/templates/campaigns/campaign_city_minor_test.xml	80e9d3699059d500e7f174482182220d38eaf1eb	1220	100644	blob
+binaries/data/mods/public/simulation/templates/campaigns/campaign_city_test.xml	9b427c4fb11bb63640aa7020c2506c21f66fbd67	1247	100644	blob
+binaries/data/mods/public/simulation/templates/campaigns/campaign_religious_test.xml	711fbcebd64ee500aae9a0596c0f299816df580f	755	100644	blob

@@ -1,0 +1,10 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/simulation/templates/vision_revealers/10_meters.xml	c6b6df12baec687b00399f9a8eca73415715c55b	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/15_meters.xml	81f44a2fd5782b2f1f073ed87d2445503bce091c	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/20_meters.xml	16523d88e06500d96afb94d602e12059e9fbaf0a	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/25_meters.xml	8e9df6268c3c305fd8dda7852e8ed8f31934fe5e	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/30_meters.xml	3984c0256fa4a7a1bf7a1b2b373cacf5aa2bd276	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/40_meters.xml	d20580f36df50a7a2d9573f05b70efc026c27a85	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/50_meters.xml	ab1305140f91c378ef7d83e11903108d5c701626	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/60_meters.xml	a6e0dda55a0b68cf41a73ab0dd408457c037ba9f	137	100644	blob
+binaries/data/mods/public/simulation/templates/vision_revealers/80_meters.xml	efbd7f002b291af52a67f297fffd1d6beaf1801a	137	100644	blob

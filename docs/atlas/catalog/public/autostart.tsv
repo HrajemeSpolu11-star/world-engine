@@ -1,0 +1,6 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/autostart/autostart_client.js	32e79f3980714c0b391f0dd2cbce857cea6b270e	1340	100644	blob
+binaries/data/mods/public/autostart/autostart_host.js	17b71657b61d1aa83d53ba51a99bfcc808ba0b11	2326	100644	blob
+binaries/data/mods/public/autostart/autostart.js	d9971648738d5a1e8b954a8c516d94daf6fd7d11	730	100644	blob
+binaries/data/mods/public/autostart/cmd_line_args.js	44bce7774c5d86e31e57156f2bfad6fd873b3375	8391	100644	blob
+binaries/data/mods/public/autostart/entrypoint.js	cc782fdcfdd3827437c3adb76b7c2521cee018ea	1675	100644	blob

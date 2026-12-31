@@ -1,0 +1,3 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/_test.xero/a/b/test1.xml	e0ecb3c9bdc1b263a52aa741b551576f89224dfb	21	100644	blob
+binaries/data/mods/_test.xero/test1.xml	e0ecb3c9bdc1b263a52aa741b551576f89224dfb	21	100644	blob

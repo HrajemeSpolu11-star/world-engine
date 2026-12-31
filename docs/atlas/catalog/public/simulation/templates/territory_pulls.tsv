@@ -1,0 +1,7 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_10.xml	d3ac2561f05dd777200ae117ae73cbdc4f1fb518	212	100644	blob
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_20.xml	4786f468e7b685b205c9ff759ea8eb0800ebd4dd	212	100644	blob
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_30.xml	c4bbd443a0b964a3bd6a71a76845d1c46e123202	212	100644	blob
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_40.xml	b43a4290e14c284214989f3b21cff8ec3e7ee290	212	100644	blob
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_50.xml	6aa94655c2b5dbff4414c2155112594f62a5e15e	212	100644	blob
+binaries/data/mods/public/simulation/templates/territory_pulls/territory_pull_60.xml	a39fa1ca431d62a774853314c7f19d993b153c1d	212	100644	blob

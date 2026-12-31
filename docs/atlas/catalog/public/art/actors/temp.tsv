@@ -1,0 +1,12 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/art/actors/temp/animal_pen.xml	f944ca7fe4c49b102d210dfa121893a953b24f42	502	100644	blob
+binaries/data/mods/public/art/actors/temp/cc.xml	71198483b767ba0157e63f08571dbe61984ea5c9	416	100644	blob
+binaries/data/mods/public/art/actors/temp/fence_wood_long_a.xml	ec801dabbd18c44bc9293388b1800310ecdb0ff5	505	100644	blob
+binaries/data/mods/public/art/actors/temp/fence_wood_short_a.xml	2c8ce51ba56f5ac80cb4ef8de541f5b7bdb94b39	506	100644	blob
+binaries/data/mods/public/art/actors/temp/reservoir_water.xml	2dc329d42178eb0ce3d36de0967062d957e06a11	361	100644	blob
+binaries/data/mods/public/art/actors/temp/reservoir.xml	1f50dc12672bc6e47b967bce0732957b064cdd5a	580	100644	blob
+binaries/data/mods/public/art/actors/temp/statue_pers_bull.xml	4f917615b0653eaba356bc5595773d0ee7c4888a	461	100644	blob
+binaries/data/mods/public/art/actors/temp/test_tower.xml	a4c43911620a180c35e704030df367907b5406fb	432	100644	blob
+binaries/data/mods/public/art/actors/temp/wallring.xml	27edb39fab2daf7d0621637b9b833f0aaf214897	444	100644	blob
+binaries/data/mods/public/art/actors/temp/water_plane.xml	52b79e4f2c39cfdc6cd5f2e978d38b0f517754f3	363	100644	blob
+binaries/data/mods/public/art/actors/temp/waterfall.xml	86df7b64d02c9f90bc352d676a5a52cdf7768190	349	100644	blob

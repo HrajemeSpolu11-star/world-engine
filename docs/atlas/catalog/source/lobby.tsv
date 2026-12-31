@@ -1,0 +1,10 @@
+path	git_object_sha	git_bytes	mode	kind
+source/lobby/Globals.cpp	6b9a26985de981bd047999769b80d7383a0a03d7	820	100644	blob
+source/lobby/IXmppClient.h	983da67620125a7a67d4ebd3763d0463f0314ca9	3311	100644	blob
+source/lobby/scripting/GlooxScriptConversions.cpp	cc703b9c69f8d47a29180d98b585840ff1ab9546	2347	100644	blob
+source/lobby/scripting/JSInterface_Lobby.cpp	1d7916423c68842e8815375e759827f91e40f27e	7953	100644	blob
+source/lobby/scripting/JSInterface_Lobby.h	5eba1ecc91649f6796bf4f199be9842253d3480a	891	100644	blob
+source/lobby/StanzaExtensions.cpp	f8ee2ed470cf0624d7edb3f69e9e4d7ef3fd49d8	9328	100644	blob
+source/lobby/StanzaExtensions.h	50240368394f5885306e84cfeaca5e2ceb1b64b5	4394	100644	blob
+source/lobby/XmppClient.cpp	4641821462fefe8465e56159e4df284dede6990a	47861	100644	blob
+source/lobby/XmppClient.h	edf4eaa3f51e7186d457a4db13dc9c212531fe38	8810	100644	blob

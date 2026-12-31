@@ -1,0 +1,9 @@
+path	git_object_sha	git_bytes	mode	kind
+.gitea/CODEOWNERS	70103d6ec5e98e21f2cda77cd8e04e71730c5b73	1211	100644	blob
+.gitea/ISSUE_TEMPLATE/config.yaml	698a59c1fb9b533feb000c77663577255dc62a47	233	100644	blob
+.gitea/ISSUE_TEMPLATE/defect.yaml	419ec90f919402b0b3de7a45c6f4573923e00c4e	1185	100644	blob
+.gitea/ISSUE_TEMPLATE/enhancement.yaml	76466d7157e63a3579f5e72203fe259574a6ff9d	852	100644	blob
+.gitea/ISSUE_TEMPLATE/release-process.md	4e24d8efa906be5f3e7bed58ae7e993780eaede9	4547	100644	blob
+.gitea/workflows/checkrefs.yml	d592702a0bad315be7ce2f3d2bb50829649fac52	2960	100644	blob
+.gitea/workflows/lint.yml	a11d51c365159ae4c1b91a84760d2b905d34846d	2551	100644	blob
+.gitea/workflows/pre-commit.yml	e23ac08e4343de8298a7d8fc4b1f8d97b400d470	612	100644	blob

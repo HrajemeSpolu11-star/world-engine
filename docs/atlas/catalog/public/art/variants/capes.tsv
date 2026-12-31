@@ -1,0 +1,11 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/art/variants/capes/approach_fruit.xml	5efa10e4e6c7cc716aa6c1a2eb8b0f50847f6ca9	353	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_grain_han.xml	8880d17e526d2505192e0265a2402faeaa4a8943	82	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_grain.xml	d7af5f64719ec85e0d191ff1a4d2ddac7a115b5d	340	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_meat.xml	fc7a58187279e85ad627718db4b168d51e1db92d	347	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_ore.xml	ccc58ea5644583762ae345cc03a85ac796c3f081	346	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_praise.xml	003375d7ad125cacd01286f71441092fabbc830f	349	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_rock.xml	48462779ce7254acab1db9473ac9536df5b33ee9	347	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_ruins.xml	c7d16dc904c076f55af68184e132ee29f9e58cda	348	100644	blob
+binaries/data/mods/public/art/variants/capes/approach_tree.xml	4f75a1c16cb52d48dc69dfc512b58dad360eb42c	339	100644	blob
+binaries/data/mods/public/art/variants/capes/base.xml	d3d20bd8a089f72d7994e747d7b4d12230c48093	218	100644	blob

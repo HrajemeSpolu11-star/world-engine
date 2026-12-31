@@ -1,0 +1,5 @@
+path	git_object_sha	git_bytes	mode	kind
+source/i18n/L10n.cpp	2032459a6dc03152d86aa7733359636279962d0b	17833	100644	blob
+source/i18n/L10n.h	559e125d45ec85d6853f40a6d0d625c691daef92	19985	100644	blob
+source/i18n/scripting/JSInterface_L10n.cpp	a25a055afa1db827987787628226d333e37df7be	3849	100644	blob
+source/i18n/scripting/JSInterface_L10n.h	fee481e6c87df0b466d81798f28ea0c2ec7ed088	1528	100644	blob

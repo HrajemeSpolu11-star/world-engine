@@ -1,0 +1,3 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/campaigns/new_maps.json	b1bb9da3870abca32117a877bae62172bb15d931	221	100644	blob
+binaries/data/mods/public/campaigns/tutorial.json	eaa9e1bf4eaeea29df8562e5de322447ac4d008e	937	100644	blob

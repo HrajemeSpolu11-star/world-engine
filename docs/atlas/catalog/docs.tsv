@@ -1,0 +1,14 @@
+path	git_object_sha	git_bytes	mode	kind
+docs/doxygen/CMakeLists.txt	21a4c2585bc0a795dff6b2f3ed94371e32be65f9	2780	100644	blob
+docs/doxygen/mainpage.dox	68d133d7d54dc22d2943e0bbae3deef13343f6b0	692	100644	blob
+docs/doxygen/pyrogenesis.png	193357f7ce39af266a0c70a4435ee6cbcb6ea0ad	130	100644	blob
+docs/doxygen/style.css	b9c674a54ef3e0283a900218f4500685a9383843	191	100644	blob
+docs/io_thesis.pdf	0f8afce03e293d795d70578c37e65d3e111acb11	149919	100644	blob
+docs/pathfinder.pdf	eb0615a2284262345c6c098aa057f1c69b37f0e9	122494	100644	blob
+docs/pathfinder.tex	6a575a139fe0be5f1b8f94dd12d2c0f19793f459	38133	100644	blob
+docs/ray_intersect.bib	04f63ab17f0f3df4a6a4be8f981364d6df4eef7b	236	100644	blob
+docs/ray_intersect.pdf	5e4ce4e728eaa13affd2100844747d6f59fd33be	38893	100644	blob
+docs/ray_intersect.tex	78b1fc5a426337fd1baa0385d12ece95e4808d7d	13298	100644	blob
+docs/README.md	a1b411a3f20aaa81fb728574339366051cc6dd7c	460	100644	blob
+docs/timing_pitfalls.pdf	b3c3da2574b8a00e2d8c1d83b04979e773625ba6	159010	100644	blob
+docs/timing_pitfalls.tex	977d050bfecafebe770748cc3661bf0b89663791	21179	100644	blob

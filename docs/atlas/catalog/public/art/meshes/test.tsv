@@ -1,0 +1,6 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/art/meshes/test/globaltest.dae	dfa8377bc724f28358c9e0885fc79bddf75b4eed	131	100644	blob
+binaries/data/mods/public/art/meshes/test/reservoir-water.dae	41b42a4f39cc69fb333b27fcfca1e071ff1d123e	129	100644	blob
+binaries/data/mods/public/art/meshes/test/reservoir.dae	9fdeec5e236fc70076db73f553ae4291f52b7aae	129	100644	blob
+binaries/data/mods/public/art/meshes/test/waterfall.dae	2273cf8fac060d3ca1e3a13807d4e2167bcc340d	129	100644	blob
+binaries/data/mods/public/art/meshes/test/waterplane.dae	4dd9c7e2ad589995948df58a62a796632d4c5d56	129	100644	blob

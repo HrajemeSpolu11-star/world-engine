@@ -1,0 +1,102 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/art/textures/skies/cirrus/back.dds	4e34983d0c0e179e7d2482a450ed47aa213f62e4	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cirrus/front.dds	81e32a79b00faaa7d3adefcbeb8a130b28b05f94	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cirrus/left.dds	2d021a25c0be14e3ddd95f99d5dda6002fe4a24f	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cirrus/right.dds	639aa26588166f53eb72cf0a769e2168cdb66042	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cirrus/top.dds	bab36c19209cfd93fb2a92402e374a0bb058b6b1	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cloudless/back.dds	2a9a752fff0252c7f1c18f855be5205d02bec9b2	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cloudless/front.dds	c17ed9aab7a57afc1bf1079252496706656769f4	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cloudless/left.dds	5bc38604253c0eac934c3776f8cabe38f31a2cb6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cloudless/right.dds	c4009242f9a4ee11a473363c7ed5b851e858a8eb	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cloudless/top.dds	5d49492f3ecee7c63bce718347e90151836b2c23	131	100644	blob
+binaries/data/mods/public/art/textures/skies/cumulus/back.dds	bb511e74fe6d59baceaf2a24ce0b99ec0a4ca34e	132	100644	blob
+binaries/data/mods/public/art/textures/skies/cumulus/front.dds	11cc5e60707508b96b29975b2d78b674233cec2d	132	100644	blob
+binaries/data/mods/public/art/textures/skies/cumulus/left.dds	d6631ced54f633b570e0c96ca4e02fdebaaef76c	132	100644	blob
+binaries/data/mods/public/art/textures/skies/cumulus/right.dds	fd1d3d070b15ecbe41e5c52614a5689324c4f8d7	132	100644	blob
+binaries/data/mods/public/art/textures/skies/cumulus/top.dds	a6469236aa805e59e2360487c4785a68e0d51869	132	100644	blob
+binaries/data/mods/public/art/textures/skies/dark/back.dds	85ea033efe3c133c41779980c1419ac3cbaf40b6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark/front.dds	22c5c43a79259f5415840570d0cdcfce23227d5e	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark/left.dds	791ecff7fa6627378aba14c0f86222b0ea94be19	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark/right.dds	73b2105203a444a7042968cef95873f8ce070e29	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark/top.dds	68eda3eb33742924690d77f8708d91797840a886	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark2/back.dds	3f268005a3e7e4458eaac79be19ffa413f688bcb	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark2/front.dds	e2d66c4435a959daa321b25b5e20004a81c89144	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark2/left.dds	6efb828e1c7e92506e9253d7311ac5022580bccd	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark2/right.dds	3be6e0d7f401a3f723692081681c194c836720c7	131	100644	blob
+binaries/data/mods/public/art/textures/skies/dark2/top.dds	ba413bd8aacff5523f4e08b15769468d35af3359	131	100644	blob
+binaries/data/mods/public/art/textures/skies/desert/back.dds	b8df949bae7350cc5563289735c76f3f42ae8ebc	132	100644	blob
+binaries/data/mods/public/art/textures/skies/desert/front.dds	bf88bc3997a764516ec9365d0b414c7a60b251d4	132	100644	blob
+binaries/data/mods/public/art/textures/skies/desert/left.dds	ab21f78038ab1387b9b957ea4edb62254252dcbe	132	100644	blob
+binaries/data/mods/public/art/textures/skies/desert/right.dds	998a8b4c555db84b8048b0030e830c72177a3ca7	132	100644	blob
+binaries/data/mods/public/art/textures/skies/desert/top.dds	762fd9d15db488b2568315b234462882b8201513	132	100644	blob
+binaries/data/mods/public/art/textures/skies/fog/back.dds	5f725681a4a83379e5026b84e61962e3b03b9660	131	100644	blob
+binaries/data/mods/public/art/textures/skies/fog/front.dds	3cc797e253fd4e69a54e504983c054873c1303fe	131	100644	blob
+binaries/data/mods/public/art/textures/skies/fog/left.dds	b6d828a793c0758949f85e94bf3d479d758970c4	131	100644	blob
+binaries/data/mods/public/art/textures/skies/fog/right.dds	f3a63962bbc6bab59b24be26184250b0b9e1d359	131	100644	blob
+binaries/data/mods/public/art/textures/skies/fog/top.dds	23505c53787bbc0a46dcc359292affaf66bd9618	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/back.dds	0cd0bd1b032701614c1654aa2faacc3832c63b3f	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/bottom.dds	55fa00326bcdd28175d87739fd18c75cdb03c16b	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/front.dds	66ab2e6bea9636f2ef26706bb288dfbf0aeccf1c	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/left.dds	b7171f19cb8fde2a1471d5387c59dcd56e321107	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/right.dds	b319a42ac3539364861226d9a18ba63e5cac3f18	131	100644	blob
+binaries/data/mods/public/art/textures/skies/mountainous/top.dds	e5cc940fd90725c7d01a73071db8e4631333301d	131	100644	blob
+binaries/data/mods/public/art/textures/skies/overcast/back.dds	9bb622b5ead0eb74a6aa191b2e388ee5a5ee39a8	131	100644	blob
+binaries/data/mods/public/art/textures/skies/overcast/front.dds	2b6f4d3e18b0cc2cc15c5b2599b09789e63b532a	131	100644	blob
+binaries/data/mods/public/art/textures/skies/overcast/left.dds	4d6a91388dbbf8749f71b65398968f5dbe9d6269	131	100644	blob
+binaries/data/mods/public/art/textures/skies/overcast/right.dds	48549fdf72847afa086a95b61f2a8bb1a9dd1aa6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/overcast/top.dds	754f4fb826321d42a302cef7152ae55fc017b2a9	131	100644	blob
+binaries/data/mods/public/art/textures/skies/rain/back.dds	860fd272ae43c7c27a27702a14df31fa6fc6c64d	131	100644	blob
+binaries/data/mods/public/art/textures/skies/rain/front.dds	27f3b307e581cffa92c891648b55b7ea68bc30f1	131	100644	blob
+binaries/data/mods/public/art/textures/skies/rain/left.dds	4dd6de64d58e65af108802c4200d4b09d033e1a3	131	100644	blob
+binaries/data/mods/public/art/textures/skies/rain/right.dds	b9d45b96095d88c84487ab38607f97f19477fbb8	131	100644	blob
+binaries/data/mods/public/art/textures/skies/rain/top.dds	a5a640ead65910a9ab182a04f6be68463f4136be	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stormy/back.dds	6141854eaa1d7f3dd084e27298fdf63e43265a66	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stormy/front.dds	4b955f34619206c556d7e5ac92d4f8eeca52286d	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stormy/left.dds	f39ba3ee7f95cec8ff1412f378a03f24348f90fa	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stormy/right.dds	e9231b284fa9ffc7d08ac445e73341bd14aeefd7	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stormy/top.dds	977e81ba055951c149fce3a7dfb428a8a6f855a9	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus_2/back.dds	49f5bc7d0bcdbbdd526e68e56d42d00510cfd70e	132	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus_2/front.dds	d9feba120b4493a4d2835348bd302500e084e2d3	132	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus_2/left.dds	1b9a379c67b63257c374517d6854b2d18923b35e	132	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus_2/right.dds	495b9e65f39f15bf5c4d9627ccdbef8798cd95fa	132	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus_2/top.dds	85a313d864f7c133f5ecdd19824f92b66273472e	132	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus/back.dds	b926df55bd146483dfd433ba09299ba8ae2c6ab0	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus/front.dds	0deb0033499cb94a52941f3a94607676e11a0e6d	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus/left.dds	3848d4384845a2337c7cfc32f61f6fa4b2a313b5	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus/right.dds	3262191d54caad914850f087e383b3de657a93a0	131	100644	blob
+binaries/data/mods/public/art/textures/skies/stratus/top.dds	d36b33bb0d6cf3f3bec249394d062f9daadaf57f	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny 1/back.dds	ae955de0d4163237696ce55fba2b3be9be441d57	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny 1/front.dds	afa48f7870e96370e9bcfedde45249fbf0100561	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny 1/left.dds	473321f4ba965da798eded08ab5ce5e1e754ecb7	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny 1/right.dds	d29c5f6b30f1b5f715de1ec1dffb7bbea4655cb1	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny 1/top.dds	23bd104ecb4f738693c329dc6b789983b3c03210	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny/back.dds	dd98c90d95b3e6ba201971121d186aad9937bcc5	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny/front.dds	4b2414eccf8732d4f9020f994ba05dc31b71bf2c	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny/left.dds	1b72c22c28ce44839c5297502b8e8727247500df	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny/right.dds	dc5ce77a8faa15125beb53d2030290632fc33217	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunny/top.dds	b3f30b5c75b97023042e5eae2f42bf3448167590	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunrise/back.dds	5f6e3181f3ee2f8c9d2660ca5dbe33fc0f2aa4c1	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunrise/front.dds	7d802ba095a6effc419144e65090b2afb88b1082	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunrise/left.dds	fdfd5e92ba11428b7132577de7457ddd865f4f07	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunrise/right.dds	61160b30253750c9a1d54f1b81962b788fecc3c6	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunrise/top.dds	0934912766afc433e803b7a03406960cc3c956e8	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 1/back.dds	959f5d1ef42c2656187d2ddd3b71c1b58219dff5	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 1/front.dds	2c373497ca67065e630334ecbc847877ba332c8e	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 1/left.dds	02887757f017e6ad8b810511be1523ffd9725610	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 1/right.dds	0083ef337b121d596b1e9bccad14bea647b47ac6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 1/top.dds	4ca1de4b289952c963964aeb280907b74a51f982	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 2/back.dds	09ae4e1fb30e1af1d6c91b6a58dc913c1ae8830d	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 2/front.dds	dbbc774e7c9a355aa4521a57138d23a57956e737	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 2/left.dds	8b89690767f7d829785079574115c5954ad9d744	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 2/right.dds	b5363e14680f3ab8b52f33dd113bdbc5de7b91c9	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset 2/top.dds	ab693b130a95a242f13fa19c51b56167067cef19	132	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset/back.dds	a7856171a45663f4ad00ec82ee6724ebd05f8f69	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset/front.dds	de5755c80ab6824dfce155562d3a6974d19583f6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset/left.dds	29848b7bb5c9ed249b92c9efe16527c8557ec467	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset/right.dds	048d1625284f7976d9d8511de3083a214d785170	131	100644	blob
+binaries/data/mods/public/art/textures/skies/sunset/top.dds	dc85b359e7221bbd9e31d36ffcc5819b527de100	131	100644	blob
+binaries/data/mods/public/art/textures/skies/twilight/back.dds	5e2e6a26d9c9abea8216d54dc59a1025c92a65bb	131	100644	blob
+binaries/data/mods/public/art/textures/skies/twilight/front.dds	833d67dffb2191cf61204111409586eccb6d2683	131	100644	blob
+binaries/data/mods/public/art/textures/skies/twilight/left.dds	737e8a90bf32bd9d2594277fc5820ae835e7b3cf	131	100644	blob
+binaries/data/mods/public/art/textures/skies/twilight/right.dds	e991fca2f9e03e965b95ef8db870f5591580edb6	131	100644	blob
+binaries/data/mods/public/art/textures/skies/twilight/top.dds	4be9dedab4afc135d29317d43a554d3a9b7c88a0	131	100644	blob

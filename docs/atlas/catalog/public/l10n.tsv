@@ -1,0 +1,3 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/l10n/.tx/config	71c7589e92c9dc55403a2f5bd1405771a1e42edd	2440	100644	blob
+binaries/data/mods/public/l10n/messages.json	a342194318cba29ede022d3fe9d6ced92cb39c77	30371	100644	blob

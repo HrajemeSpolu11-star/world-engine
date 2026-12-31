@@ -1,0 +1,12 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_A.xml	034a4fe448a8bae817cd8b79570d9fe72753dc0a	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_B.xml	f7c22ceb7080bc6517d920facd17d5956283e064	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_C.xml	6ea8861e0005bb74cfcfda72a48362f9177a08cc	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_D.xml	eaf0dbcf4d05b67d0421e88f46ac824e131a15fe	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_E.xml	c81f87862d42c5a185a7cd466700a7003f5fb376	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_F.xml	a25f57772577d900430e251c9b84c329abd39601	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_G.xml	ec91d961748a4a0a72d7f1d9fbc2372ce1c8f0f2	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_H.xml	e6753bddaadbe0c2e4f5c1dd0a9be2fdedc2a114	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_I.xml	d410bf27e1483a5f31c41f48e6688fab769904a3	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_J.xml	7161f2b5f3ea1ee8aea56b7a6e06925c0552a5c2	252	100644	blob
+binaries/data/mods/public/simulation/templates/trigger/trigger_point_K.xml	ab0ff3c11bf81903a929b2d0db89dda386a11f1b	252	100644	blob

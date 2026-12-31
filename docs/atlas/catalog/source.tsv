@@ -1,0 +1,4 @@
+path	git_object_sha	git_bytes	mode	kind
+source/CxxTestRunner.tpl	e66c8dcda4df0df22e878c81c231aa756b1c5810	3404	100644	blob
+source/main.cpp	0ad09c1815ee4cae1a43fefde2f92eb91378fbd5	23733	100644	blob
+source/test_setup.cpp	2729b1aa91edaaf3697c80a997effc2e4c912354	4296	100644	blob

@@ -1,0 +1,4 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/public/art/textures/misc/rallypoint_line_mask.png	f94b4110d54dbd91f0f2d379ea85e4ff5fa6e598	129	100644	blob
+binaries/data/mods/public/art/textures/misc/rallypoint_line.png	358ff2189190b739545a692d19d76334e5640f20	129	100644	blob
+binaries/data/mods/public/art/textures/misc/textures.xml	60c95ba11e2cdf972b373f8111a8619b5c781b47	117	100644	blob

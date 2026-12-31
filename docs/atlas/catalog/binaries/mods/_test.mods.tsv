@@ -1,0 +1,6 @@
+path	git_object_sha	git_bytes	mode	kind
+binaries/data/mods/_test.mods/config/moda.cfg	c8951f4c037fb054aef9d47cbe3568d21af0b7a5	23	100644	blob
+binaries/data/mods/_test.mods/config/modb.cfg	d75c427e1b01f42ab3ddd9cccc953e8831c7d531	7	100644	blob
+binaries/data/mods/_test.mods/config/modreplace.cfg	4c1cc9cf9bacfa6a018e16ca8db8b0136ad5f6cd	58	100644	blob
+binaries/data/mods/_test.mods/config/modscoped.cfg	46227d1af81266e7edff81f0b21092336f694208	16	100644	blob
+binaries/data/mods/_test.mods/config/start.cfg	4b26cb81b88a5743793ecbbc0ccf25e352a7ed25	46	100644	blob
