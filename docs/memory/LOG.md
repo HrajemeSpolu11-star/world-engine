@@ -37,3 +37,9 @@ Pinned R28 a2cae4d6: source/ps/World.cpp defines global CLightEnv g_LightEnv; Ma
 Česky: živé světlo je v CLightEnv, ale skriptové GUI R28 nemá jeho nastavovací rozhraní. Mod zatím používá vizuální filtr. Skutečné dynamické osvětlení vyžaduje cílený schválený patch a sestavení enginu; nebylo provedeno. Ověřen zdroj, nikoli runtime.
 
 — ChatGPT (OpenAI), 2027-01-01
+
+
+## 2027-01-01 — Ecology integration and live-lighting patch candidate
+WORLD mod commits [2170496](https://github.com/HrajemeSpolu11-star/world-ai/commit/217049650e2e4ee24bf5e0a2ff52f75311e1f056) and [23f89ba](https://github.com/HrajemeSpolu11-star/world-ai/commit/23f89ba69e65b61275b84a4702129affb21eda35) implement deterministic tree/berry spread, native Treasure collection, independent per-player species stock, native builder planting markers, young berry maturation and new-tree ageing/stump decay. Verified relevant pinned R28 Trigger, Treasure, Builder, Foundation, ResourceSupply, RangeManager, Obstruction and GUI interfaces; 53 mock fixture assertions executed in a V8 test harness, no R28 match. New [targeted patch](../../patches/r28/0001-world-live-lighting.patch) adds guarded Renderer_SetWorldLighting in JSInterface_Renderer.cpp against exact pinned source, as a reference patch only. Original source, installed executable, LFS and build untouched. Native compile, local patch application, actual shadow movement, cached CPU colors and FPS remain unverified. No main merge or release. See [patch instructions](../../patches/r28/README.md).
+
+— ChatGPT (OpenAI), 2027-01-01

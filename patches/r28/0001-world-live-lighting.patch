@@ -1,0 +1,61 @@
+diff --git a/source/renderer/scripting/JSInterface_Renderer.cpp b/source/renderer/scripting/JSInterface_Renderer.cpp
+--- a/source/renderer/scripting/JSInterface_Renderer.cpp
++++ b/source/renderer/scripting/JSInterface_Renderer.cpp
+@@ -19,13 +19,17 @@
+ 
+ #include "JSInterface_Renderer.h"
+ 
++#include "graphics/LightEnv.h"
+ #include "graphics/TextureManager.h"
+ #include "ps/CStr.h"
+ #include "ps/CStrIntern.h"
++#include "ps/Game.h"
++#include "ps/World.h"
+ #include "renderer/Renderer.h"
+ #include "renderer/RenderingOptions.h"
+ #include "scriptinterface/FunctionWrapper.h"
+ 
++#include <cmath>
+ #include <string>
+ 
+ namespace JSI_Renderer
+@@ -66,6 +70,31 @@
+ 	return g_Renderer.GetTextureManager().TextureExists(filename);
+ }
+ 
++// WORLD presentation-only bridge; the simulation state is never modified.
++bool SetWorldLighting(double sunR, double sunG, double sunB,
++	double ambientR, double ambientG, double ambientB, double elevation, double rotation)
++{
++	if (!g_Game || !g_Game->IsGameStarted() || g_RenderingOptions.GetRenderPath() != RenderPath::SHADER)
++		return false;
++
++	const double colors[] = { sunR, sunG, sunB, ambientR, ambientG, ambientB };
++	for (const double value : colors)
++		if (!std::isfinite(value) || value < 0.0 || value > 4.0)
++			return false;
++
++	// Avoid the singular zenith direction in R28 CalculateSunDirection.
++	if (!std::isfinite(elevation) || elevation < 0.0 || elevation > 1.5 ||
++		!std::isfinite(rotation) || rotation < -6.283186 || rotation > 6.283186)
++		return false;
++
++	// Validate every argument before touching the shared presentation environment.
++	g_LightEnv.m_SunColor = RGBColor(static_cast<float>(sunR), static_cast<float>(sunG), static_cast<float>(sunB));
++	g_LightEnv.m_AmbientColor = RGBColor(static_cast<float>(ambientR), static_cast<float>(ambientG), static_cast<float>(ambientB));
++	g_LightEnv.SetElevation(static_cast<float>(elevation));
++	g_LightEnv.SetRotation(static_cast<float>(rotation));
++	return true;
++}
++
+ #define REGISTER_BOOLEAN_SCRIPT_SETTING(NAME) \
+ ScriptFunction::Register<&Get##NAME##Enabled>(rq, "Renderer_Get" #NAME "Enabled"); \
+ ScriptFunction::Register<&Set##NAME##Enabled>(rq, "Renderer_Set" #NAME "Enabled");
+@@ -76,6 +105,7 @@
+ 	ScriptFunction::Register<&TextureExists>(rq, "TextureExists");
+ 	ScriptFunction::Register<&GetRenderDebugMode>(rq, "Renderer_GetRenderDebugMode");
+ 	ScriptFunction::Register<&SetRenderDebugMode>(rq, "Renderer_SetRenderDebugMode");
++	ScriptFunction::Register<&SetWorldLighting>(rq, "Renderer_SetWorldLighting");
+ 	REGISTER_BOOLEAN_SCRIPT_SETTING(DisplayFrustum);
+ 	REGISTER_BOOLEAN_SCRIPT_SETTING(DisplayShadowsFrustum);
+ }
